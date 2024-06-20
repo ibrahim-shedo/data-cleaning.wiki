@@ -1,0 +1,103 @@
+Customer Call List Data Cleaning Project - Roadmap
+Project Overview
+This project focuses on cleaning and preparing a customer call list dataset for machine learning algorithms or further analysis. The key objectives include formatting phone numbers, handling missing values, standardizing data formats, and creating a clean list of customers who are eligible to be called.
+
+Roadmap
+Phase 1: Project Setup
+Define Objectives:
+
+Clearly outline the goals of the data cleaning process.
+Identify the key metrics for success.
+Initial Setup:
+
+Set up the project repository.
+Ensure all necessary libraries and tools (e.g., pandas, Jupyter Notebook) are installed.
+Phase 2: Data Exploration
+Load the Dataset:
+
+Import the dataset (Customer Call List.csv) into a pandas DataFrame.
+Display the first few rows to understand its structure.
+Initial Data Inspection:
+
+Check for missing values.
+Inspect the data types of each column.
+Identify columns that might need cleaning or transformation.
+Phase 3: Data Cleaning
+Remove Unwanted Columns:
+
+Drop columns that are not useful for the analysis (Not_Useful_Column, Unnamed: 8, Unnamed: 9).
+Handle Duplicates:
+
+Identify and remove duplicate rows to ensure data integrity.
+Clean Phone Numbers:
+
+Remove non-numeric characters from phone numbers.
+Format phone numbers to the standard 000-000-0000 format.
+Handle Missing Values:
+
+Fill missing values (NaN, N/a, etc.) with appropriate placeholders or drop them if necessary.
+Standardize Yes/No Responses:
+
+Convert Yes to Y and No to N for consistency.
+Split Address Column:
+
+Separate the Address column into Street_address, State, and Zip_code.
+Remove Invalid Entries:
+
+Drop rows where Do_Not_Contact is Y.
+Drop rows with invalid or missing phone numbers.
+Phase 4: Data Validation
+Validate Cleaning Steps:
+
+Ensure all transformations and cleaning steps have been applied correctly.
+Verify the data consistency and integrity after cleaning.
+Summary Statistics:
+
+Generate summary statistics to understand the cleaned data.
+Check for any remaining anomalies or inconsistencies.
+Phase 5: Documentation and Reporting
+Documentation:
+
+Document the data cleaning steps in a Jupyter Notebook.
+Provide clear explanations and comments within the code.
+Create README:
+
+Write a comprehensive README file explaining the project, steps taken, and how to use the cleaned data.
+Create Wiki/Roadmap:
+
+Develop a detailed wiki or roadmap to outline the project’s objectives, tasks, and milestones.
+Phase 6: Next Steps and Future Work
+Further Analysis:
+
+Use the cleaned dataset for exploratory data analysis or feature engineering.
+Apply machine learning algorithms as needed.
+Continuous Improvement:
+
+Identify areas for improvement in the data cleaning process.
+Implement additional data cleaning techniques as required based on feedback and results.
+Timeline
+Week 1:
+Project setup and initial data exploration.
+Week 2:
+Data cleaning and handling missing values.
+Week 3:
+Data validation and documentation.
+Week 4:
+Finalize documentation, reporting, and planning next steps.
+Milestones
+Milestone 1:
+Completion of initial data exploration and inspection.
+Milestone 2:
+Successful implementation of all data cleaning steps.
+Milestone 3:
+Validation and verification of the cleaned dataset.
+Milestone 4:
+Comprehensive documentation and project wiki/roadmap creation.
+Contributors
+[Your Name]
+[Additional Contributors]
+License
+[Include your license information here, if applicable.]
+
+Acknowledgements
+Special thanks to [anyone or any resource that assisted in the project].
